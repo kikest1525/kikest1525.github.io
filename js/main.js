@@ -237,7 +237,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
         close(); form.scrollIntoView({behavior: 'smooth', block: 'center'});
         setTimeout(() => form.querySelector('input, textarea')?.focus({preventScroll: true}), 450);
       }});
-      else acts.push({icon: 'form', title: 'Send a message', sub: 'Go to the contact form', href: 'contact.html#contact-form'});
+      else acts.push({icon: 'form', title: 'Send a message', sub: 'Go to the contact form', href: '/contact#contact-form'});
       acts.push({icon: 'copy', title: 'Copy email', sub: 'Paste it in any email app', run: () => copy(email)});
       acts.push({icon: 'mail', title: 'Open email app', sub: 'Write from your own email', href: 'mailto:' + email});
       open('Email', email, acts);
