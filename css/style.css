@@ -184,7 +184,7 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 footer a{text-decoration:none}
 footer a:hover{color:var(--ink)}
-footer nav{display:flex;gap:22px}
+footer nav{display:flex;flex-wrap:wrap;gap:10px 22px}
 
 /* ===== Dark & bold theme (active via data-style on <html>) ===== */
 [data-style="dark"]{
@@ -362,3 +362,37 @@ footer nav{display:flex;gap:22px}
 .launch-offer p b{color:var(--ink)}
 .launch-offer .btn{border-color:var(--accent);color:var(--accent);padding:11px 18px}
 .launch-offer .btn:hover{background:var(--accent);color:#111}
+
+/* ===== Contact menu (phone / email) ===== */
+.csheet{position:fixed;inset:0;z-index:200;display:grid;place-items:center}
+.csheet[hidden]{display:none}
+.csheet-backdrop{position:absolute;inset:0;background:rgba(0,0,0,.55);backdrop-filter:blur(4px);opacity:0;transition:opacity .22s ease}
+.csheet-panel{position:relative;width:min(400px,calc(100% - 32px));background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 30px 80px rgba(0,0,0,.45);opacity:0;transform:translateY(12px) scale(.97);transition:opacity .22s ease,transform .22s cubic-bezier(.2,.8,.2,1)}
+.csheet.open .csheet-backdrop{opacity:1}
+.csheet.open .csheet-panel{opacity:1;transform:none}
+.csheet-grab{display:none}
+.csheet-label{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.csheet-value{font-size:20px;font-weight:700;margin-top:4px;word-break:break-all}
+.csheet-actions{display:grid;gap:8px;margin-top:18px}
+.csheet-btn{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:13px 14px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;cursor:pointer;text-decoration:none;transition:border-color .15s,background .15s,transform .1s}
+.csheet-btn:hover,.csheet-btn:focus-visible{border-color:var(--accent);outline:none}
+.csheet-btn:active{transform:scale(.98)}
+.csheet-btn b{display:block;font-size:15px}
+.csheet-btn small{display:block;font-size:13px;color:var(--muted);margin-top:1px}
+.csheet-ic{flex:none;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:var(--accent);color:#111}
+.csheet-ic svg{width:18px;height:18px}
+.csheet-cancel{width:100%;margin-top:10px;padding:12px;border:0;border-radius:14px;background:transparent;color:var(--ink-2);font:inherit;font-weight:600;cursor:pointer}
+.csheet-cancel:hover{color:var(--ink)}
+.csheet-toast{position:fixed;left:50%;bottom:28px;z-index:210;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--accent);color:#111;font-weight:700;font-size:14px;padding:11px 18px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.35);transition:opacity .2s,transform .2s;white-space:nowrap}
+.csheet-toast.show{opacity:1;transform:translate(-50%,0)}
+@media (max-width: 640px){
+  .csheet{place-items:end center}
+  .csheet-panel{width:100%;border-radius:22px 22px 0 0;padding:12px 18px calc(18px + env(safe-area-inset-bottom));transform:translateY(100%)}
+  .csheet-grab{display:block;width:40px;height:4px;border-radius:4px;background:var(--line);margin:0 auto 14px}
+  .csheet.open .csheet-panel{transform:none}
+}
+@media (prefers-reduced-motion: reduce){ .csheet-panel,.csheet-backdrop,.csheet-toast{transition:none} }
+/* Keep the contact card inside narrow screens (long email address) */
+.contact-card > *{min-width:0}
+.contact-lines a{overflow-wrap:anywhere;min-width:0}
+.contact-lines a > :last-child{min-width:0}
