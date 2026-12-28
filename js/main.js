@@ -67,15 +67,24 @@ document.querySelectorAll('.hero, .page-hero').forEach(section => {
   const ctx = c.getContext('2d');
   let w, h, pts = [], running = false, raf;
   const resize = () => {
+    const nw = section.clientWidth, nh = section.clientHeight;
+    // Phones fire resize when the address bar shows/hides while scrolling.
+    // Only rebuild when the section's size really changed, and keep existing dots.
+    if (nw === w && nh === h) return;
+    const ow = w, oh = h;
+    w = nw; h = nh;
     const dpr = Math.min(devicePixelRatio || 1, 2);
-    w = section.clientWidth; h = section.clientHeight;
     c.width = w * dpr; c.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     const n = Math.min(110, Math.round(w * h / 13000));
-    pts = Array.from({length: n}, () => ({
+    const make = () => ({
       x: Math.random() * w, y: Math.random() * h,
       vx: (Math.random() - .5) * .35, vy: (Math.random() - .5) * .35,
       r: Math.random() * 1.6 + .6
-    }));
+    });
+    if (!pts.length) { pts = Array.from({length: n}, make); return; }
+    for (const p of pts) { p.x *= w / ow; p.y *= h / oh; }
+    while (pts.length < n) pts.push(make());
+    pts.length = n;
   };
   const LINK = 130, MOUSE = 180;
   const draw = () => {
