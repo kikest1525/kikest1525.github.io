@@ -111,7 +111,7 @@ section.block{padding:120px 0;border-top:1px solid var(--line)}
 .step p{margin:0;color:var(--muted);font-size:15.5px}
 
 /* Pricing */
-.offer{display:flex;align-items:center;gap:24px;padding:22px 26px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:16px;background:var(--bg2);margin-bottom:48px}
+.offer{display:flex;align-items:center;gap:24px;padding:22px 26px;border:1px solid rgba(201,244,91,.35);border-radius:16px;background:rgba(201,244,91,.05);margin-bottom:48px}
 .offer p{margin:0;flex:1;color:var(--muted)}
 .offer p b{color:var(--ink);font-weight:600}
 .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
