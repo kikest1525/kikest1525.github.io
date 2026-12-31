@@ -1,96 +1,83 @@
 <!DOCTYPE html>
-<html lang="en" data-style="dark">
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="theme-color" content="#0f0f0d">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta property="og:title" content="Carlos Pico — Web Design for Local Businesses">
-<meta property="og:description" content="Websites and online ordering tools for small businesses in Staten Island and NYC. From $500.">
-<meta property="og:image" content="img/fd-home-dec26.jpg">
-<title>About — Carlos Pico</title>
-<meta name="description" content="Carlos Pico is a web developer and CS student in Staten Island, NY, building websites for local businesses.">
+<meta name="theme-color" content="#111310">
+<title>About — Pico Digital</title>
+<meta name="description" content="Pico Digital is a Staten Island web studio founded by Carlos Pico.">
+<meta property="og:title" content="Pico Digital — Websites for local businesses">
+<meta property="og:description" content="Professional websites, online ordering systems and digital tools for local businesses in Staten Island and NYC. From $500.">
+<meta property="og:image" content="https://carlospicoweb.com/img/fd-home-dec26.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23d4ff3a%27/%3E%3Ctext x=%2750%25%27 y=%2758%25%27 text-anchor=%27middle%27 dominant-baseline=%27middle%27 font-family=%27Arial%27 font-weight=%27700%27 font-size=%2730%27 fill=%27%23111%27%3ECP%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23C9F45B'/%3E%3Cpath d='M4 33 L17 11 L23 21 L27 15 L36 33 Z' fill='%23111310'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 <header class="nav">
   <div class="wrap">
-    <a href="/" class="logo" aria-label="Carlos Pico, home"><span class="mark">CP</span>Carlos Pico</a>
-    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+    <a href="/" class="brand" aria-label="Pico Digital, home"><svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 33 L17 11 L23 21 L27 15 L36 33 Z" fill="#F5F4EE"/><path d="M17 11 L21.2 18.1 L17 16 L12.8 18.1 Z" fill="#C9F45B"/></svg><span>pico digital<span class="dot">.</span></span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav-links">Menu</button>
     <nav class="nav-links" id="nav-links">
       <a href="/">Home</a>
       <a href="/work">Work</a>
       <a href="/services">Services</a>
       <a href="/pricing">Pricing</a>
       <a href="/about" aria-current="page">About</a>
-      <a href="/contact" class="btn btn-primary">Contact</a>
+      <a href="/contact" class="btn btn-line">Contact</a>
     </nav>
   </div>
 </header>
 
 <main>
   <section class="page-hero">
-    <canvas class="fx-bg" aria-hidden="true"></canvas>
-    <div class="hero-grid" aria-hidden="true"></div>
-    <div class="hero-glow g1" aria-hidden="true"></div>
-    <div class="hero-glow g2" aria-hidden="true"></div>
     <div class="wrap">
-      <p class="eyebrow">About me</p>
-      <h1>Local, hands-on, and <em>easy to work with.</em></h1>
-      <p class="lede">Web developer and Computer Science student in Staten Island, NY.</p>
+      <p class="label fade">About</p>
+      <h1 class="fade">Local, hands-on, and <em class="s">easy to work with.</em></h1>
+      <p class="lede fade">Pico Digital is a Staten Island web studio founded by Carlos Pico.</p>
     </div>
   </section>
-  <section class="about">
-    <div class="wrap">
-      <div class="reveal">
-        <div class="quote-card" style="margin-top:0">
-          <ul class="facts">
-            <li><b>Staten Island, NY</b><span>Meet in person or by phone</span></li>
-            <li><b>CS at CUNY CSI</b><span>Class of 2027</span></li>
-            <li><b>English &amp; Spanish</b><span>Hablo español</span></li>
-          </ul>
-        </div>
+
+  <section class="block">
+    <div class="wrap about">
+      <div class="fade">
+        <div class="portrait">Photo of Carlos coming soon</div>
+        <ul class="facts">
+          <li><b>Staten Island, NY</b><span>Meet in person or by phone</span></li>
+          <li><b>CS at CUNY CSI</b><span>Class of 2027</span></li>
+          <li><b>English &amp; Spanish</b><span>Hablo espa&ntilde;ol</span></li>
+        </ul>
       </div>
-      <div class="about-body reveal">
-        <p>I'm Carlos, a <strong>Computer Science student at the College of Staten Island (CUNY)</strong>. I build websites and online tools for small local businesses.</p>
+      <div class="about-body fade">
+        <blockquote>&ldquo;Pico&rdquo; is my last name, and the Spanish word for <em class="s">peak.</em></blockquote>
+        <p>I&rsquo;m Carlos, the founder of Pico Digital and a <strong>Computer Science student at the College of Staten Island (CUNY)</strong>. I build websites and online tools for local businesses, and the name says what I&rsquo;m here for: helping them reach their peak online.</p>
         <p>My biggest project so far is <strong>Food Dynasty Supermarket</strong>. I replaced their old Wix site with a fast, mobile-first website, and built the online ordering system and staff app behind it. Working closely with the store taught me what small businesses actually need: fewer phone calls, fewer mistakes, and customers who can find you.</p>
-        <p>When you work with me, you work with me directly, from the first call to launch and after. No agency, no hand-offs, and a price that makes sense for a small business.</p>
+        <p>When you work with Pico Digital, you work with me directly, from the first call to launch and after. No hand-offs, and a price that makes sense for a small business.</p>
+        <p class="sig">Carlos Pico, Founder</p>
         <div class="skills">
-          <div>
-            <h4>Build with</h4>
-            <div class="chips" style="margin:0"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">SQL</span><span class="chip">Python</span><span class="chip">C++</span></div>
-          </div>
-          <div>
-            <h4>Tools</h4>
-            <div class="chips" style="margin:0"><span class="chip">Supabase</span><span class="chip">PostgreSQL</span><span class="chip">Cloudflare</span><span class="chip">Git/GitHub</span><span class="chip">Photoshop</span></div>
-          </div>
+          <div><h3>Build with</h3><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>SQL</span><span>Python</span><span>C++</span></div></div>
+          <div><h3>Tools</h3><div class="tags"><span>Supabase</span><span>PostgreSQL</span><span>Cloudflare</span><span>Git/GitHub</span><span>Photoshop</span></div></div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="cta-band-wrap">
-    <div class="wrap">
-      <div class="cta-band reveal">
-        <div>
-          <h2>Let's work together.</h2>
-          <p>You work with me directly, from the first call to launch.</p>
-        </div>
-        <a href="/contact" class="btn">Get in touch
-          <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      </div>
+  <section class="cta">
+    <div class="wrap fade">
+      <h2>Let&rsquo;s work <em class="s">together.</em></h2>
+      <p>You work with me directly, from the first call to launch.</p>
+      <a href="/contact" class="btn btn-primary">Get in touch</a>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>© <span id="year">2026</span> Carlos Pico · Web design in Staten Island, NY</span>
-    <nav><a href="/">Home</a><a href="/work">Work</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/contact">Contact</a></nav>
+    <span>&copy; <span id="year">2026</span> Pico Digital &middot; Staten Island, NY</span>
+    <nav><a href="/work">Work</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/contact">Contact</a></nav>
   </div>
 </footer>
 
