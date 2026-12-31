@@ -256,3 +256,6 @@ footer a:hover{color:var(--ink)}
 .contact-card > *{min-width:0}
 .contact-lines a{overflow-wrap:anywhere;min-width:0}
 .contact-lines a > :last-child{min-width:0}
+
+.portrait.has-photo{padding:0;border:1px solid var(--line);overflow:hidden;display:block}
+.portrait.has-photo img{width:100%;height:100%;object-fit:cover;display:block}
